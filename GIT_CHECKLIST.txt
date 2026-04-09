@@ -1,0 +1,63 @@
+GIT CHECKLIST — Smart Local File Assistant
+==========================================
+
+FIRST-TIME SETUP
+----------------
+[ ] 1. Install Git if not already installed
+        https://git-scm.com/download/win
+
+[ ] 2. Configure your identity (one-time)
+        git config --global user.name "Your Name"
+        git config --global user.email "you@example.com"
+
+[ ] 3. Create a .gitignore file in the project root
+        Contents to include:
+            __pycache__/
+            *.pyc
+            .pytest_cache/
+            action_log.jsonl
+            ~/.smart-file-assistant/
+
+[ ] 4. Initialize the local repo
+        git init
+
+[ ] 5. Create a new empty repo on GitHub (no README, no .gitignore)
+        https://github.com/new
+
+[ ] 6. Add the remote origin
+        git remote add origin https://github.com/<your-username>/<repo-name>.git
+
+FIRST COMMIT & PUSH
+--------------------
+[ ] 7. Stage all files
+        git add .
+
+[ ] 8. Verify what will be committed
+        git status
+
+[ ] 9. Create the initial commit
+        git commit -m "Initial commit: Smart Local File Assistant"
+
+[ ] 10. Push to GitHub
+        git push -u origin main
+
+        (If your default branch is 'master', use 'master' instead of 'main')
+
+SUBSEQUENT CHANGES
+------------------
+[ ] 11. Stage changed files
+        git add .
+        (or stage specific files: git add main.py agents/planner.py)
+
+[ ] 12. Commit with a descriptive message
+        git commit -m "your message here"
+
+[ ] 13. Push changes
+        git push
+
+USEFUL COMMANDS
+---------------
+    git status              # see changed/staged files
+    git log --oneline       # view commit history
+    git diff                # see unstaged changes
+    git branch              # list branches
